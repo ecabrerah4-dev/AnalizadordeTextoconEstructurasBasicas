@@ -1,0 +1,3 @@
+Analizador de texto basicos video 
+explicativo
+https://umgt-my.sharepoint.com/:v:/g/personal/ecabrerah4_miumg_edu_gt/IQDlmwp-U8TUSpMJvtT2mc85AdNn5B3dnE3SJEqPriBgNr4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=C6FIaj
